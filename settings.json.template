@@ -614,20 +614,6 @@
         {
           // enabled: Enable/disable this particular social link (true/false)
           //          If set to false, the link will be completely inaccessible
-          "enabled": false,
-          // tooltip_text: Social link tooltips are always prefixed by the "coin.name" setting followed by the text from this tooltip_text setting. Ex: Exor Telegram
-          "tooltip_text": "Telegram",
-          // url: The exact url that the social link should navigate to
-          "url": "https://t.me/flopcoin",
-          // fontawesome_class: A string of css classes, separated by spaces that can be used to display a fontawesome icon for this social link. See https://fontawesome.com/ for more info
-          "fontawesome_class": "fa-brands fa-telegram",
-          // image_path: The path to an image file that will be displayed for this social link
-          //             NOTE: The path root is /public
-          "image_path": ""
-        },
-        {
-          // enabled: Enable/disable this particular social link (true/false)
-          //          If set to false, the link will be completely inaccessible
           "enabled": true,
           // tooltip_text: Social link tooltips are always prefixed by the "coin.name" setting followed by the text from this tooltip_text setting. Ex: Exor Website
           "tooltip_text": "Website",
